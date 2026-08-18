@@ -1,50 +1,30 @@
 <template>
   <header class="header">
     <!-- Logo -->
-      <Title size="middle" weight="700">🌴 Lucas</Title>
+    <Title size="middle" weight="700">🌴 Lucas</Title>
 
     <!-- 导航 -->
     <nav class="nav">
-      <Button
-        type="primary"
-        @click="goTo('/')"
-      >
-        首页
-      </Button>
+      <Button type="primary" @click="goTo('/')"> 首页 </Button>
 
-      <Button
-        type="primary"
-        @click="goTo('/about')"
-      >
-        关于我
-      </Button>
+      <Button type="primary" @click="goTo('/projects')"> 项目 </Button>
 
-      <Button
-        type="primary"
-        @click="goTo('/projects')"
-      >
-        项目
-      </Button>
+      <Button type="primary" @click="goTo('/blog')"> 博客 </Button>
 
-      <Button
-        type="primary"
-        @click="goTo('/blog')"
-      >
-        博客
-      </Button>
+      <Button type="primary" @click="goTo('/about')"> 关于我 </Button>
     </nav>
   </header>
 </template>
 
 <script setup lang="ts">
-import { useRouter } from 'vue-router'
-import { Button, Title } from 'animal-island-vue'
+import { useRouter } from "vue-router";
+import { Button, Title } from "animal-island-vue";
 
-const router = useRouter()
+const router = useRouter();
 
 const goTo = (path: string) => {
-  router.push(path)
-}
+  router.push(path);
+};
 </script>
 
 <style scoped>
@@ -57,7 +37,6 @@ const goTo = (path: string) => {
   align-items: center;
   justify-content: space-between;
 }
-
 
 .nav {
   display: flex;

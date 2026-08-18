@@ -8,8 +8,6 @@
         <main class="main">
           <RouterView />
         </main>
-
-        <AppFooter />
       </div>
     </Card>
   </Cursor>
@@ -18,18 +16,28 @@
 <script setup lang="ts">
 import { RouterView } from "vue-router";
 import AppHeader from "@/components/AppHeader.vue";
-import AppFooter from "@/components/AppFooter.vue";
-import { Card } from "animal-island-vue";
+import { Card, Cursor } from "animal-island-vue";
 </script>
 
 <style scoped>
 .layout {
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
 }
 
 .main {
   flex: 1;
+  overflow-y: auto;
+  /* 隐藏滚动条 - Firefox */
+  scrollbar-width: none;
+  /* 隐藏滚动条 - IE/Edge */
+  -ms-overflow-style: none;
+}
+
+/* 隐藏滚动条 - Chrome/Safari/Edge */
+.main::-webkit-scrollbar {
+  display: none;
 }
 </style>

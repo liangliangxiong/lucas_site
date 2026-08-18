@@ -11,12 +11,42 @@ const router = createRouter({
       name: 'home',
       component: () => import('@/views/Home.vue'),
     },
-    // 项目列表页：完成 Projects.vue 后取消注释。
-    // { path: '/projects', name: 'projects', component: () => import('@/views/Projects.vue') },
-    // 项目详情页：完成 ProjectDetail.vue 后取消注释。
-    // { path: '/projects/:slug', name: 'project-detail', component: () => import('@/views/ProjectDetail.vue') },
-    // 最后启用 404，避免开发阶段的未完成路由直接跳转错误页。
-    // { path: '/:pathMatch(.*)*', name: 'not-found', component: () => import('@/views/NotFound.vue') },
+    {
+      // 关于我
+      path: '/about',
+      name: 'about',
+      component: () => import('@/views/About.vue'),
+    },
+    {
+      // 项目列表页
+      path: '/projects',
+      name: 'projects',
+      component: () => import('@/views/Projects.vue'),
+    },
+    {
+      // 项目详情页：根据路由参数 slug 匹配对应项目
+      path: '/projects/:slug',
+      name: 'project-detail',
+      component: () => import('@/views/ProjectDetail.vue'),
+    },
+    {
+      // 博客列表页
+      path: '/blog',
+      name: 'blog',
+      component: () => import('@/views/Blog.vue'),
+    },
+    {
+      // 博客详情页：根据路由参数 slug 匹配对应文章
+      path: '/blog/:slug',
+      name: 'blog-detail',
+      component: () => import('@/views/BlogDetail.vue'),
+    },
+    {
+      // 404 页面：匹配所有未命中的路径，放在最后
+      path: '/:pathMatch(.*)*',
+      name: 'not-found',
+      component: () => import('@/views/NotFound.vue'),
+    },
   ],
 })
 

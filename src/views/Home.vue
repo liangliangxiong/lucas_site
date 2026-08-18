@@ -9,6 +9,18 @@ import { Typewriter } from "animal-island-vue";
         <h1>Welcome to Lucas Site</h1>
         <p :style="{ color: 'orange' }">This is the home page.</p>
       </Typewriter>
+            <Typewriter :speed="40">
+        <h1>Welcome to Lucas Site</h1>
+        <p :style="{ color: 'orange' }">This is the home page.</p>
+      </Typewriter>
+            <Typewriter :speed="40">
+        <h1>Welcome to Lucas Site</h1>
+        <p :style="{ color: 'orange' }">This is the home page.</p>
+      </Typewriter>
+            <Typewriter :speed="40">
+        <h1>Welcome to Lucas Site</h1>
+        <p :style="{ color: 'orange' }">This is the home page.</p>
+      </Typewriter>
     </div>
   </section>
 </template>
