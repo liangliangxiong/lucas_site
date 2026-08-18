@@ -1,6 +1,7 @@
 <template>
   <Cursor>
     <Card pattern="brown">
+      <!-- 全站固定骨架：导航、当前路由页面、页脚。不要在这里写首页业务内容。 -->
       <div class="layout">
         <AppHeader />
 
